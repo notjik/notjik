@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="57" height="30" viewBox="6 2 57 30">
+  <style>
+    svg { color: #246ccc }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #9fbdff }
+      text { fill: #fff }
+    }
+  </style>
+  <path fill="currentColor" d="M8 11h3.5c.4 3.8 1.8 6.4 3.7 7V11h3.3v4c1.8-.2 3.8-2.1 4.4-4h3.5a9 9 0 0 1-4.5 5.8c2.1.9 4.3 3 5.2 6.2h-3.7c-.8-2-2.3-3.7-4.9-4.1V23C11.9 23 8.4 18.8 8 11Z"/>
+  <text x="31" y="22" fill="#242139" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold">VK</text>
+</svg>

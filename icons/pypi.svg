@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="67" height="30" viewBox="6 2 67 30">
+  <style>
+    svg { color: #935a07 }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #ffd574 }
+      text { fill: #fff }
+    }
+  </style>
+  <path d="m8 13 8-4.5 8 4.5v8l-8 4.5L8 21Zm0 0 8 4.5 8-4.5m-8 4.5v8M12 11l8 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="29" y="22" fill="#242139" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold">PyPI</text>
+</svg>

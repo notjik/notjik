@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="30" viewBox="10 2 96 30">
+  <style>
+    svg { color: #175cb5 }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #c4a7ff }
+      text { fill: #fff }
+    }
+  </style>
+  <g fill="currentColor">
+    <circle cx="15" cy="10.5" r="2"/>
+    <path d="M13.3 14h3.4v11h-3.4zM19 14h3.3v1.5A4 4 0 0 1 26 13.7c3.1 0 4.3 1.8 4.3 5V25h-3.5v-5.6c0-1.8-.5-2.7-2-2.7s-2.3 1-2.3 2.9V25H19z"/>
+  </g>
+  <text x="37" y="22" fill="#242139" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold">LinkedIn</text>
+</svg>

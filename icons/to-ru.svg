@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="86" height="24" viewBox="0 0 86 24">
+  <title>Русский</title>
+  <style>
+    svg { color: #6437bc }
+    @media (prefers-color-scheme: dark) { svg { color: #c4a7ff } }
+  </style>
+  <g stroke="currentColor" stroke-width="1.5" fill="none">
+    <circle cx="10" cy="12" r="8"/>
+    <ellipse cx="10" cy="12" rx="3.5" ry="8"/>
+    <path d="M2 12h16"/>
+  </g>
+  <text x="25" y="17" fill="currentColor" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="bold">Русский</text>
+</svg>
